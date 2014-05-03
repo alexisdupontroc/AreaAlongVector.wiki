@@ -1,5 +1,5 @@
-HOME
+[HOME](./wiki/Home)
 
 ***
 
-TODO
+[TODO](./wiki/Todo)
