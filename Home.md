@@ -4,9 +4,9 @@
 
 This plugin draws rectangle areas along polylines according to field values. It was developed in order to show car traffic volumes on a road network. Since a road has most often two ways, drawing a rectangle on each side, proportional to volume values, offered a good solution.
 
-![Input Vector Shapefile](img/image001.png)
-![Plugin Form](img/image002.png)
-![Output Shapefile](img/image003.png)
+![Input Vector Shapefile](https://github.com/alexisdupontroc/AreaAlongVector/raw/master/img/image001.png)
+![Plugin Form](https://github.com/alexisdupontroc/AreaAlongVector/raw/master/img/image002.png)
+![Output Shapefile](https://github.com/alexisdupontroc/AreaAlongVector/raw/master/img/image003.png)
 
 ## What does the plugin do?
 
