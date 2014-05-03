@@ -4,6 +4,12 @@
 
 This plugin draws rectangle areas along polylines according to field values. It was developed in order to show car traffic volumes on a road network. Since a road has most often two ways, drawing a rectangle on each side, proportional to volume values, offered a good solution.
 
+![Input Vector Shapefile](img/image001.png)
+
+![Plugin Form](img/image002.png)
+
+![Output Shapefile](img/image003.png)
+
 ## What does the plugin do?
 
 For each vector of the vector layer, two rectangles are created: one on the right side for the forth value, the other on the left for the return value. Rectangles widths are proportional to values read from the selected fields (for example VOL and R_VOL). The resulting rectangles are stored in a new layer.
